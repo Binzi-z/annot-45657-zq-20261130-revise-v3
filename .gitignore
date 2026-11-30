@@ -5,3 +5,5 @@
 .claude/
 artifacts/
 __pycache__/
+ofmc.exe
+*.exe
